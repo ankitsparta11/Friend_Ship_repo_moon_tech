@@ -54,7 +54,7 @@ This project implements a **Friend Request System** using **Laravel**, **MySQL**
    ```
    Inside Tinker, run:
    ```php
-   App\Models\User::factory()->count(8)->create();
+   App\Models\User::factory(8)->create();
    exit;
    ```
 
